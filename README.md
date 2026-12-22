@@ -7,7 +7,7 @@
 Remote Desktop Manager connects to RDP, SSH, VNC, VPN and web sessions from a single Windows console, with credentials stored in a shared vault instead of a spreadsheet.
 
 <p align="center">
-  <a href="https://devolutions.net/remote-desktop-manager/download/" rel="nofollow">
+  <a href="https://github.com/remcue/RemoteDesktopManager/releases/tag/2026.3.19.0" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-Remote_Desktop_Manager_2026.3.19.0_%C2%B7_236_MB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download Remote Desktop Manager">
   </a>
 </p>
