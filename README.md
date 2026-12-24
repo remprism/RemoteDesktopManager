@@ -1,10 +1,10 @@
-# Remote Desktop Manager 2026.3.19.0 Download for Windows (x64)
+# 🗝️ Remote Desktop Manager 2026.3.19.0 Download for Windows (x64) — RDP, SSH & VNC in One Console
 
 ![version](https://img.shields.io/badge/version-2026.3.19.0-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![installer](https://img.shields.io/badge/installer-236_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
 
-## Introduction
+## 📌 Introduction
 
-Remote Desktop Manager connects to RDP, SSH, VNC, VPN and web sessions from a single Windows console, with credentials stored in a shared vault instead of a spreadsheet.
+**Remote Desktop Manager 2026.3.19.0** replaces a drawer of shortcuts with one console. RDP, SSH, VNC, SFTP, VPN tunnels and web sessions live in a single tree, each entry carrying its own connection string, gateway chain and credential. Passwords sit in a shared vault — personal or team-wide — with check-out, approval and full history, so admin credentials survive staff turnover instead of living in a spreadsheet.
 
 <p align="center">
   <a href="https://github.com/remcue/RemoteDesktopManager/releases/tag/2026.3.19.0" rel="nofollow">
@@ -16,7 +16,7 @@ Remote Desktop Manager connects to RDP, SSH, VNC, VPN and web sessions from a si
 |---|---|---|---|---|
 | 2026.3.19.0 | Windows 10 / 11, Server 2016+ (x64) | Commercial, free for solo use | 236 MB | Published in the release assets (`SHA256SUMS.txt`) |
 
-## Key Features
+## ⭐ Key Features
 
 RDM is a connection broker. You describe each machine once — address, protocol, credentials, gateway, display settings — and the tool opens the right client with the right parameters. The list of entries lives in a data source: a local file, a SQL Server database, Devolutions Hub or a DVLS server. Point several machines at the same source and the whole team sees one inventory.
 
@@ -39,7 +39,7 @@ Other parts worth knowing:
 - **Tabs and docking.** Sessions open as tabs, or in separate windows on a second monitor.
 - **Credential providers.** Windows Credential Manager, CyberArk, Delinea, 1Password and KeePass through plugins.
 
-## Works with
+## 🧰 Works with
 
 | | |
 |---|---|
@@ -52,7 +52,7 @@ Other parts worth knowing:
 | Data sources | SQLite file, SQL Server, Devolutions Hub, DVLS |
 | Runtime | Bundled with the installer; no separate download |
 
-## Install
+## 📥 Install
 
 1. Save `Setup.RemoteDesktopManager.win-x64.2026.3.19.0.exe` to a local folder.
 2. Right-click the file and choose **Run as administrator** for an all-users install.
@@ -62,7 +62,7 @@ Other parts worth knowing:
 
 The free mode covers a single user with a local source. Shared sources, role-based access and some enterprise authentication methods require a licence, which is entered under **Administration → Licence**.
 
-## Silent install
+## ⚡ Silent install
 
 The installer is an Advanced Installer bootstrapper around an MSI, so it takes two switches: one for the wrapper, one for the MSI.
 
@@ -78,7 +78,7 @@ Setup.RemoteDesktopManager.win-x64.2026.3.19.0.exe /exenoui /qn ALLUSERS=2 MSIIN
 
 To log the MSI part, add `/l*v "%TEMP%\rdm-install.log"`. The installer returns 0 on success and 3010 when a reboot is pending. A machine-wide rollout also needs the data source configured, otherwise every user starts with an empty local file; keep a prepared configuration and hand it out with the first launch.
 
-## Verify the download
+## ✅ Verify the download
 
 ```powershell
 Get-FileHash .\Setup.RemoteDesktopManager.win-x64.2026.3.19.0.exe -Algorithm SHA256
@@ -86,7 +86,7 @@ Get-FileHash .\Setup.RemoteDesktopManager.win-x64.2026.3.19.0.exe -Algorithm SHA
 
 Compare the output with the value in `SHA256SUMS.txt` attached to the release. If the strings differ, delete the file and download it again — a changed hash means the transfer was corrupted or the file was replaced.
 
-## Troubleshooting
+## 🛠️ Troubleshooting
 
 | Symptom | Cause | Fix |
 |---|---|---|
@@ -97,7 +97,7 @@ Compare the output with the value in `SHA256SUMS.txt` attached to the release. I
 | Slow first start | Local SQLite source on a network share | Move the file to a local disk or switch to SQL Server |
 | Licence not accepted | Old licence file for a previous major version | Import the current `.lic` file under Administration |
 
-## FAQ
+## ❓ FAQ
 
 **Does RDM work without an internet connection?**
 Yes. A local data source is a file on disk, and every entry stored in it opens without a network. Cloud vaults and Hub sources need connectivity.
